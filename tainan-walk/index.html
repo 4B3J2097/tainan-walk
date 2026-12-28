@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>慢步府城 Tainan Walk｜台南深度旅遊多媒體攻略</title>
+<meta name="description" content="慢步府城（Tainan Walk）— 台南深度旅遊多媒體攻略網站：主題路線、飲食記憶、建築地景、自然風光、住宿推薦與旅人工具箱。">
+<!-- 字體：思源黑體 + Montserrat（提案書 03 視覺規範）。無網路時會自動退回系統字體，不影響使用 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== 導覽列 ===== -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">慢</span>
+      <span><b>慢步府城</b><small>TAINAN WALK</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#story">核心故事</a>
+      <a href="#explore">探索景點</a>
+      <a href="#itineraries">主題路線</a>
+      <a href="#areas">六大區塊</a>
+      <a href="#audio">語音導覽</a>
+      <a href="#tips">旅人工具箱</a>
+    </nav>
+    <button class="fav-badge" id="favNavBtn" type="button">♥ 我的行程單<span id="favCount">0</span></button>
+  </div>
+</header>
+
+<!-- ===== Hero 首頁 ===== -->
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap hero-content">
+    <span class="hero-tag">台南深度旅遊多媒體攻略</span>
+    <h1>慢步府城<span class="en">TAINAN WALK</span></h1>
+    <p>放慢腳步，用雙腳與味蕾感受台南的新舊交融。從清晨牛肉湯的熱氣，到漁光島的夕陽——跟著我們的路線、美食與語音導覽，一步一步聽見府城的聲音。</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="#explore">開始探索台南</a>
+      <a class="btn btn-ghost" href="#itineraries">看主題路線</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 核心故事 ===== -->
+<section id="story">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">OUR STORY</div>
+      <h2>府城的光影，在巷弄間緩緩流轉</h2>
+      <p>這座城市的歷史厚重感與新舊交融的日常，值得被慢慢讀懂。</p>
+    </div>
+    <div class="story-grid">
+      <div class="story-text reveal">
+        <p>當旅人踏入台南，指尖輕觸的不只是斑駁的鐵窗花與馬約利卡花磚，更是一段跨越四百年的生活記憶。從清晨牛肉湯升騰的熱氣與煙火氣，到黃昏運河夕陽灑落漁光島的微風——每一條神農街的燈籠巷弄、每一座廟宇的香火與交趾陶，都藏著台南獨有的人情味與悠閒慢活。</p>
+        <p>市面上的台南旅遊資訊多半散落於部落格與社群媒體，旅客常面臨「資訊零碎、美食景點難以統整、不確定如何順路安排」的痛點。「慢步府城」透過數位多媒體的轉譯，將零碎資訊整理成一站式的互動攻略，讓旅行不再只是走馬看花的打卡。</p>
+        <div class="story-quote">設計主軸以「溫暖、質感、易讀」為核心——讓你在規劃行程時，就能獲得如漫步台南巷弄般的舒適體驗。</div>
+      </div>
+      <div class="story-img reveal">
+        <img src="images/chihkan-day.jpg" alt="台南赤崁樓白天景觀">
+      </div>
+    </div>
+    <div class="goal-list">
+      <div class="goal reveal">
+        <h3>使用者體驗目標</h3>
+        <p>一站式、視覺直覺且具沉浸感的攻略介面，降低資訊搜尋門檻，提供依行政區／時間／主題的快速篩選。</p>
+      </div>
+      <div class="goal reveal">
+        <h3>品牌效應目標</h3>
+        <p>建立具在地質感與人文溫度的旅遊媒體品牌，提升自由行旅客的停留時間與回訪率。</p>
+      </div>
+      <div class="goal reveal">
+        <h3>商業與擴散目標</h3>
+        <p>建構社群導流與在地商家合作機制（如民宿、咖啡廳桌卡 QR Code），擴大平台知名度與實用價值。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 探索：景點與店家 ===== -->
+<section id="explore" style="padding-top:10px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">EXPLORE</div>
+      <h2>探索府城景點與店家</h2>
+      <p>依行政區、預算與主題快速篩選，找到適合自己的景點與店家。</p>
+    </div>
+
+    <div class="filter-bar reveal" id="filterBar">
+      <div class="pills" id="categoryPills">
+        <button class="pill active" data-cat="all" type="button">全部</button>
+        <button class="pill" data-cat="food" type="button">飲食記憶</button>
+        <button class="pill" data-cat="architecture" type="button">建築地景</button>
+        <button class="pill" data-cat="nature" type="button">自然風光</button>
+        <button class="pill" data-cat="stay" type="button">住宿推薦</button>
+      </div>
+      <label>行政區
+        <select id="districtSelect">
+          <option value="all">全部行政區</option>
+          <option>中西區</option><option>安平區</option><option>東區</option>
+          <option>北區</option><option>南區</option>
+        </select>
+      </label>
+      <label>預算
+        <select id="budgetSelect">
+          <option value="all">不限預算</option>
+          <option value="0">免費</option>
+          <option value="1">$200 以下</option>
+          <option value="2">$200–500</option>
+          <option value="3">$500 以上</option>
+        </select>
+      </label>
+      <input type="search" id="searchInput" placeholder="搜尋景點、標籤…（如：牛肉湯）">
+    </div>
+
+    <p class="result-count" id="resultCount"></p>
+    <div class="cards" id="placeCards"></div>
+  </div>
+</section>
+
+<!-- ===== 主題路線 ===== -->
+<section id="itineraries">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">ITINERARIES</div>
+      <h2>主題路線</h2>
+      <p>不知道怎麼安排？從一日遊、二日遊到雨天備案與無車族攻略，照著走就對了。</p>
+    </div>
+    <div class="tabs reveal" id="routeTabs"></div>
+    <div class="route-card reveal" id="routeCard"></div>
+  </div>
+</section>
+
+<!-- ===== 六大內容區塊 ===== -->
+<section id="areas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">CONTENTS</div>
+      <h2>六大內容區塊</h2>
+      <p>網站資訊架構（提案書 04）：主導覽分為六大核心區塊，點選任意區塊即可依主題篩選景點。</p>
+    </div>
+    <div class="area-grid">
+      <article class="area-card area-route reveal" data-goto="itineraries">
+        <span class="en">ITINERARIES</span><h3>主題路線</h3>
+        <p>一日遊／二日遊經典路線、雨天備案室內行程、無車族步行與公車攻略。</p>
+      </article>
+      <article class="area-card area-food reveal" data-cat-jump="food">
+        <span class="en">FOOD GUIDE</span><h3>飲食記憶</h3>
+        <p>國華街小吃與經典傳統味、特色飲品與伴手禮、老宅咖啡廳與深夜食堂。</p>
+      </article>
+      <article class="area-card area-arch reveal" data-cat-jump="architecture">
+        <span class="en">ARCHITECTURE</span><h3>建築地景與文化符碼</h3>
+        <p>經典古蹟與城門、老屋細節與傳統工藝、人文空間與光影。</p>
+      </article>
+      <article class="area-card area-nature reveal" data-cat-jump="nature">
+        <span class="en">NATURE &amp; SCENERY</span><h3>自然風光</h3>
+        <p>水岸夕陽與生態——運河、漁光島與四草綠色隧道。</p>
+      </article>
+      <article class="area-card area-stay reveal" data-cat-jump="stay">
+        <span class="en">STAY</span><h3>住宿推薦</h3>
+        <p>老屋民宿與特色旅店、親子飯店。</p>
+      </article>
+      <article class="area-card area-tips reveal" data-goto="tips">
+        <span class="en">TRAVEL TIPS</span><h3>旅人工具箱</h3>
+        <p>交通指南、臺語語音導覽、我的收藏行程單。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 語音導覽 ===== -->
+<section id="audio">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">AUDIO GUIDE</div>
+      <h2>臺語語音導覽</h2>
+      <p>戴上耳機，按下播放——用耳朵重塑府城聲音記憶。語音由瀏覽器內建功能發聲（建議使用 Chrome／Edge 並開啟聲音）。</p>
+    </div>
+    <div class="audio-list" id="audioList"></div>
+  </div>
+</section>
+
+<!-- ===== 我的收藏 ===== -->
+<section id="favorites">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">MY TRIP LIST</div>
+      <h2>我的台南行程單</h2>
+      <p>在景點卡片按「♥ 加入收藏」，喜歡的景點會收進這裡，出遊時隨時查閱。（收藏保存在你的瀏覽器裡，重新整理不會不見）</p>
+    </div>
+    <div class="fav-panel reveal">
+      <ul class="fav-list" id="favList"></ul>
+      <p class="fav-empty" id="favEmpty">還沒有收藏的景點——到上方探索區，點選景點卡片的「♥ 加入收藏」開始建立你的行程單吧！</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 旅人工具箱 ===== -->
+<section id="tips" style="padding-top:10px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">TRAVEL TIPS</div>
+      <h2>旅人工具箱</h2>
+      <p>交通指南與常見問題：第一次來台南，先看這裡就對了。</p>
+    </div>
+    <div id="faqList"></div>
+
+    <div class="newsletter reveal" style="margin-top:40px">
+      <h2>台南當季攻略包</h2>
+      <p>訂閱電子報，定期收到夏季冰品、秋冬美食等季節特輯——不用再東找西找攻略，慢步府城幫你整理好。</p>
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="請輸入你的 Email" required>
+        <button class="btn" type="submit">訂閱攻略包</button>
+      </form>
+      <p class="ok" id="newsletterOk" hidden>訂閱成功！歡迎加入慢步府城的行列 ♥</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 頁尾 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>慢步府城 Tainan Walk</h4>
+        <p>台南深度旅遊多媒體攻略網站。以「溫暖、質感、易讀」為設計主軸，陪你用雙腳與味蕾，感受府城的新舊交融。</p>
+      </div>
+      <div>
+        <h4>網站導覽</h4>
+        <ul>
+          <li><a href="#explore" style="color:#D8CFC2">探索景點</a></li>
+          <li><a href="#itineraries" style="color:#D8CFC2">主題路線</a></li>
+          <li><a href="#audio" style="color:#D8CFC2">語音導覽</a></li>
+          <li><a href="#tips" style="color:#D8CFC2">旅人工具箱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>專案資訊</h4>
+        <p>專案統籌／對外聯絡人：張芷涵<br>指導老師：高軒然老師（視覺傳達設計系）<br>文件版本：正式提案版 v1.0</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 慢步府城 Tainan Walk</span>
+      <span>照片來源：Unsplash／Pexels 等免費圖庫（上線前請依提案書風險對策確認授權）</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 景點詳情彈窗 ===== -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="關閉">✕</button>
+    <div class="modal-media" id="modalMedia"></div>
+    <div class="modal-body">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-info" id="modalInfo"></div>
+      <div class="tag-row" id="modalTags"></div>
+      <div class="modal-actions" id="modalActions"></div>
+    </div>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
